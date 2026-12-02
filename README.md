@@ -1,3 +1,13 @@
+> **Public mirror** · mirrored from [`pkg.go.dev/github.com/DonMikone/nkit2iso`](https://pkg.go.dev/github.com/DonMikone/nkit2iso)
+> 
+> Original repository `github.com/DonMikone/nkit2iso` was removed by its author.
+> This mirror preserves v0.1.0 so the Go module path stays resolvable
+> and the tool remains available to the emulation community.
+> Original author: **Mike Kremer** — MIT License preserved as-is.
+
+
+---
+
 # nkit2iso
 
 Convert **GameCube and Wii** `*.nkit.iso` (and GCZ-compressed `*.nkit.gcz`)
