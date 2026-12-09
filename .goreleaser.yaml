@@ -15,9 +15,7 @@ builds:
     goos: [linux, windows, darwin]
     goarch: [amd64, arm64]
     ignore:
-      # Linux/Windows ship amd64 only; macOS gets a universal binary (below).
-      - goos: linux
-        goarch: arm64
+      # Windows ships amd64 only; macOS gets a universal binary (below).
       - goos: windows
         goarch: arm64
 
